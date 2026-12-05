@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Lab</string>
+    <string name="hint_enter_name">Enter name</string>
+    <string name="hint_enter_email">Enter email</string>
+    <string name="submit">Submit</string>
+</resources>
